@@ -3,7 +3,8 @@ class demo{
     public static void main(String[] args) {
         System.out.println("hello world");
         int a=90;
-         System.out.println(a);
+        int b=80-
+         System.out.println(a+b);
         
     }
 }
