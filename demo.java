@@ -2,7 +2,7 @@
 class demo{
     public static void main(String[] args) {
         System.out.println("hello world");
-        int a=90
+        int a=90;
          System.out.println(a);
         
     }
